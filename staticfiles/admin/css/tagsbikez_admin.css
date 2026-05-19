@@ -1,0 +1,38 @@
+/* ── Dashboard Title ───────────────────── */
+.content-wrapper h1,
+#content h1 {
+    color: red !important;
+}
+
+/* ── Green links → Red (model names) ───── */
+.nav-link,
+.nav-sidebar .nav-link,
+table a,
+#content-main a {
+    color: red !important;
+}
+
+/* ── Add button (green → red) ───────────── */
+.btn-success,
+a.addlink {
+    background-color: red !important;
+    border-color: red !important;
+    color: white !important;
+}
+
+/* ── Change button (teal border → red) ─── */
+a.changelink {
+    color: red !important;
+    border-color: red !important;
+}
+
+/* ── Hover states ────────────────────────── */
+.btn-success:hover,
+a.addlink:hover {
+    background-color: darkred !important;
+    border-color: darkred !important;
+}
+
+a.changelink:hover {
+    color: darkred !important;
+}
